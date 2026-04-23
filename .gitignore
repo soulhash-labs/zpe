@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+.venv/
+phenomenology_out/
+out/
+*.egg-info/
+.DS_Store
