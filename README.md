@@ -2,7 +2,7 @@
 
 An instrumentation-first Python kernel for testable ZPF-style boundary-coupled spectral experiments.
 
-This repository open-sources a single-file phenomenological stack inspired by Douglas Miller's testable vacuum framework and built for observable-first lab workflows. It is not a claim of new physics. It is a tool for generating forward predictions, comparing them against measurements, and making the assumptions explicit enough to test.
+This repository open-sources a single-file phenomenological stack inspired by Douglas Miller's public ZPF Technologies testable vacuum framework and built for observable-first lab workflows. It is not a claim of new physics. It is a tool for generating forward predictions, comparing them against measurements, and making the assumptions explicit enough to test.
 
 ## What It Does
 
@@ -178,6 +178,11 @@ This repository uses `Apache-2.0`.
 That is the recommended license for this project because it is permissive for open science and commercial lab adoption while also providing an explicit patent grant. If the project later needs a stronger copyleft requirement, GPLv3 would be the obvious alternative, but Apache-2.0 is the best default for broad experimental reuse.
 
 ## Citation / Attribution
+
+Framework inspiration:
+
+- Douglas Miller / ZPF Technologies on X: https://x.com/zpfTechnologies
+- ZPF Technologies on Substack: https://substack.com/@zpftechnologies
 
 If you use this kernel in an experiment, include:
 
